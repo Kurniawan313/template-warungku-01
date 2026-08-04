@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Warung Bu Ratna — Masakan Rumahan Enak di [KOTA]</title>
+<meta name="description" content="Warung Bu Ratna: masakan rumahan otentik di [KOTA]. Menu harian segar, harga terjangkau, bisa pesan antar via WhatsApp/GoFood.">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Warung Bu Ratna [KOTA]",
+  "telephone": "+62[NOMOR_WA]",
+  "priceRange": "Rp10.000 - Rp25.000",
+  "servesCuisine": "Indonesian",
+  "address": {"@type":"PostalAddress","streetAddress":"[ALAMAT]","addressLocality":"[KOTA]","addressRegion":"Jawa Timur","addressCountry":"ID"},
+  "openingHours": "Mo-Su 07:00-20:00"
+}
+</script>
+
+<style>
+:root{
+  --bg: #FFF8F0;
+  --ink: #2B211D;
+  --primary: #B33F2F;
+  --primary-dark: #8A2E22;
+  --mustard: #E3A857;
+  --line: #F0DCC4;
+  --radius: 16px;
+  --font-display: 'Quicksand', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+*{ box-sizing:border-box; margin:0; padding:0; }
+body{ font-family:var(--font-body); background:var(--bg); color:var(--ink); line-height:1.65; }
+h1,h2,h3,.logo{ font-family:var(--font-display); font-weight:700; }
+a{ text-decoration:none; color:inherit; }
+img{ max-width:100%; display:block; }
+
+header{ position:sticky; top:0; background:var(--bg); border-bottom:2px solid var(--line); z-index:50; }
+nav{ display:flex; justify-content:space-between; align-items:center; max-width:1080px; margin:0 auto; padding:16px 20px; }
+.logo{ font-size:1.4rem; color:var(--primary-dark); }
+.logo span{ color:var(--mustard); }
+.nav-links{ display:flex; gap:24px; list-style:none; font-weight:600; font-size:.95rem; }
+.nav-cta{ background:var(--primary); color:#fff; padding:10px 20px; border-radius:100px; font-weight:700; font-size:.9rem; }
+
+.hero{ text-align:center; padding:60px 20px 40px; }
+.badge{ display:inline-block; background:var(--mustard); color:var(--primary-dark); font-weight:700; padding:6px 18px; border-radius:100px; font-size:.85rem; margin-bottom:18px; }
+.hero h1{ font-size:clamp(1.9rem,5vw,2.8rem); color:var(--primary-dark); max-width:640px; margin:0 auto 16px; }
+.hero p{ max-width:480px; margin:0 auto 26px; color:#5c4a40; }
+.hero-actions{ display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
+.btn{ padding:14px 26px; border-radius:100px; font-weight:700; display:inline-flex; align-items:center; gap:8px; }
+.btn-primary{ background:var(--primary); color:#fff; }
+.btn-ghost{ background:#fff; border:1.5px solid var(--primary); color:var(--primary); }
+
+.section{ padding:56px 20px; max-width:1080px; margin:0 auto; }
+.section h2{ text-align:center; color:var(--primary-dark); font-size:1.8rem; margin-bottom:8px; }
+.section-sub{ text-align:center; color:#8a7565; margin-bottom:34px; }
+
+/* Menu today - signature: literal daily rotation, day label makes sense */
+.menu-today{
+  background:var(--primary-dark); color:#fff; border-radius:var(--radius);
+  padding:30px; max-width:700px; margin:0 auto 40px; text-align:center;
+}
+.menu-today .day{ color:var(--mustard); font-weight:700; text-transform:uppercase; letter-spacing:1px; font-size:.85rem; margin-bottom:10px; }
+.menu-today h3{ font-size:1.6rem; margin-bottom:8px; }
+.menu-today p{ opacity:.85; }
+
+.menu-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px; }
+.menu-card{ background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:20px; display:flex; justify-content:space-between; align-items:center; gap:12px; }
+.menu-card .name{ font-weight:700; }
+.menu-card .desc{ font-size:.82rem; color:#8a7565; }
+.menu-card .price{ color:var(--primary); font-weight:800; white-space:nowrap; }
+
+.testi{ background:#fff; border:1px solid var(--line); border-radius:var(--radius); max-width:600px; margin:0 auto; padding:28px; text-align:center; }
+.testi p{ font-style:italic; margin-bottom:12px; }
+.testi .who{ font-weight:700; color:var(--primary-dark); }
+
+.cta-band{ background:var(--mustard); text-align:center; padding:50px 20px; }
+.cta-band h2{ color:var(--primary-dark); margin-bottom:10px; }
+
+footer{ background:var(--primary-dark); color:#fff; padding:40px 20px 20px; }
+.footer-grid{ display:grid; grid-template-columns:1fr 1fr; gap:24px; max-width:900px; margin:0 auto 24px; }
+.footer-grid iframe{ width:100%; height:180px; border:0; border-radius:var(--radius); }
+.footer-info p{ font-size:.9rem; opacity:.85; margin-bottom:6px; }
+.copyright{ text-align:center; font-size:.8rem; opacity:.6; }
+
+.fab-wa{ position:fixed; bottom:20px; right:20px; background:#25D366; color:#fff; width:58px; height:58px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:1.6rem; box-shadow:0 6px 16px rgba(0,0,0,.2); z-index:60; }
+
+@media (max-width:640px){ .nav-links{ display:none; } .footer-grid{ grid-template-columns:1fr; } .menu-card{ flex-direction:column; align-items:flex-start; } }
+</style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo">Warung Bu <span>Ratna</span></div>
+    <ul class="nav-links"><li><a href="#menu">Menu</a></li><li><a href="#kontak">Kontak</a></li></ul>
+    <a href="https://wa.me/62[NOMOR_WA]" class="nav-cta">Pesan Sekarang</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="badge">🍚 Masakan Rumahan Setiap Hari</div>
+  <h1>Rasa Rumah, Disajikan Hangat Setiap Hari</h1>
+  <p>Warung Bu Ratna menyajikan masakan rumahan segar dengan bumbu asli, harga bersahabat untuk keluarga di [KOTA].</p>
+  <div class="hero-actions">
+    <a href="https://wa.me/62[NOMOR_WA]" class="btn btn-primary">📲 Pesan via WhatsApp</a>
+    <a href="#menu" class="btn btn-ghost">Lihat Menu</a>
+  </div>
+</section>
+
+<section class="section" id="menu">
+  <div class="menu-today">
+    <div class="day">Menu Hari Ini</div>
+    <h3>Ayam Bakar Bumbu Bali + Sayur Asem</h3>
+    <p>Selalu segar, dimasak pagi hari</p>
+  </div>
+  <h2>Menu Andalan</h2>
+  <p class="section-sub">Semua menu bisa request tanpa pedas / extra sambal</p>
+  <div class="menu-grid">
+    <div class="menu-card"><div><div class="name">Ayam Bakar</div><div class="desc">Bumbu bali, nasi, lalapan</div></div><div class="price">Rp18.000</div></div>
+    <div class="menu-card"><div><div class="name">Pecel Sayur</div><div class="desc">Bumbu kacang khas, kerupuk</div></div><div class="price">Rp12.000</div></div>
+    <div class="menu-card"><div><div class="name">Soto Ayam</div><div class="desc">Kuah bening, koya, telur</div></div><div class="price">Rp15.000</div></div>
+    <div class="menu-card"><div><div class="name">Nasi Rawon</div><div class="desc">Daging empuk, kluwek asli</div></div><div class="price">Rp17.000</div></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="testi">
+    <p>"Rasanya persis masakan ibu di rumah, porsinya juga pas dan murah!"</p>
+    <div class="who">— Pak Budi, pelanggan tetap</div>
+  </div>
+</section>
+
+<div class="cta-band">
+  <h2>Lapar? Tinggal Chat, Kami Antar</h2>
+  <a href="https://wa.me/62[NOMOR_WA]" class="btn btn-primary" style="margin-top:14px;">Pesan Sekarang</a>
+</div>
+
+<footer id="kontak">
+  <div class="footer-grid">
+    <div class="footer-info">
+      <p>📍 [ALAMAT], [KOTA]</p>
+      <p>⏰ Setiap hari, 07.00 - 20.00</p>
+      <p>📞 0[NOMOR_WA]</p>
+    </div>
+    <iframe src="https://www.google.com/maps?q=[KOTA]&output=embed" loading="lazy"></iframe>
+  </div>
+  <p class="copyright">© 2026 Warung Bu Ratna.</p>
+</footer>
+
+<a href="https://wa.me/62[NOMOR_WA]" class="fab-wa">💬</a>
+
+</body>
+</html>
